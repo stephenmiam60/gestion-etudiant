@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon budget étudiant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Mon budget étudiant</h1>
+
+    <div class="cartes">
+        <div class="carte">Budget<br><strong id="affBudget">0</strong> FC</div>
+        <div class="carte">Dépensé<br><strong id="total">0</strong> FC</div>
+        <div class="carte">Reste<br><strong id="reste">0</strong> FC</div>
+    </div>
+    <div class="fond-barre"><div id="barre"></div></div>
+    <p id="pourcent">0 % utilisé</p>
+
+    <h2>Mon argent du mois</h2>
+    <label for="budget">Montant (FC) :</label>
+    <input type="number" id="budget" min="0">
+
+    <h2>Ajouter une dépense</h2>
+    <form id="formulaire">
+        <label for="nom">Dépense :</label>
+        <input type="text" id="nom" placeholder="Taxi-bus" required>
+
+        <label for="montant">Montant (FC) :</label>
+        <input type="number" id="montant" min="1" required>
+
+        <label for="categorie">Catégorie :</label>
+        <select id="categorie">
+            <option>Transport</option>
+            <option>Nourriture</option>
+            <option>Syllabus</option>
+            <option>Internet</option>
+            <option>Autre</option>
+        </select>
+
+        <button type="submit">Ajouter</button>
+    </form>
+
+    <h2>Mes dépenses</h2>
+    <ul id="liste"></ul>
+
+    <h2>Par catégorie</h2>
+    <ul id="resume"></ul>
+
+    <button id="nouveau">Nouveau mois</button>
+
+    <script src="script.js"></script>
+</body>
+</html>

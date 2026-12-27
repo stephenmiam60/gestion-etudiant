@@ -1,0 +1,44 @@
+body { font-family: Arial, sans-serif; background-color: #f2f4f7; color: #222; max-width: 500px; margin: 0 auto; padding: 20px; }
+h1 { text-align: center; color: #1d4ed8; }
+h2 { font-size: 18px; margin-top: 30px; }
+
+input, select { width: 100%; padding: 10px; margin: 5px 0 12px; border: 1px solid #bbb; border-radius: 6px; box-sizing: border-box; }
+button { width: 100%; padding: 12px; background-color: #1d4ed8; color: white; border: none; border-radius: 6px; cursor: pointer; }
+button:hover { background-color: #1e3a8a; }
+
+ul { padding: 0; list-style: none; }
+li { background-color: white; padding: 10px; margin-bottom: 8px; border-radius: 6px; }
+li button { width: auto; padding: 4px 10px; margin-left: 10px; font-size: 13px; background-color: #dc2626; }
+li button:hover, #nouveau:hover { background-color: #991b1b; }
+#nouveau { margin-top: 30px; background-color: #dc2626; }
+
+.cartes { display: flex; gap: 8px; }
+.carte { flex: 1; background-color: white; padding: 12px 4px; border-radius: 8px; text-align: center; font-size: 14px; }
+.fond-barre { height: 14px; background-color: #ddd; border-radius: 7px; overflow: hidden; margin-top: 15px; }
+#barre { height: 100%; width: 0; background-color: green; transition: width 0.4s; }
+html {
+    min-height: 100%;
+    background: url("fond.jpg") center / cover no-repeat fixed;
+    }
+
+body {
+    background-color: transparent;
+}
+
+.carte, li {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+body, .carte, li {
+    background-color: transparent;
+    box-shadow: none;
+}
+
+body, h1 {
+    color: white;
+    text-shadow: 0 1px 4px black, 0 0 8px black;
+}
+
+input, select {
+    color: black;
+    text-shadow: none;
+}
