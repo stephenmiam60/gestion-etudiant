@@ -93,3 +93,6 @@ document.getElementById("nouveau").addEventListener("click", function () {
 });
 
 afficher();
+if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("sw.js");
+}
